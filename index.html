@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guia de preparação: seleção docente de inglês no Senac</title>
+<meta name="description" content="Guia de estudo para a seleção docente de inglês no Senac: aula em grupo, relato de observação e conselho de classe.">
+<style>
+:root {
+  --bg: #fbfaf7; --surface: #ffffff; --ink: #1f2328; --muted: #5b6270;
+  --line: #e4e1da; --accent: #1d5fd1; --accent-soft: #eaf1fd; --warn-soft: #fff6e0; --warn: #b7791f;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14161a; --surface: #1b1e23; --ink: #e8e6e1; --muted: #a2a7b1;
+    --line: #2d3138; --accent: #7aa7ff; --accent-soft: #1c2740; --warn-soft: #2b2416; --warn: #e0b34f;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 16px; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+.layout { display: grid; grid-template-columns: 260px minmax(0, 760px); gap: 48px;
+  max-width: 1100px; margin: 0 auto; padding: 48px 24px 96px; }
+header { grid-column: 1 / -1; border-bottom: 1px solid var(--line); padding-bottom: 24px; }
+header .eyebrow { color: var(--accent); font-weight: 600; font-size: 14px; letter-spacing: .04em; text-transform: uppercase; margin: 0 0 8px; }
+header h1 { font-size: clamp(28px, 4vw, 40px); line-height: 1.15; margin: 0; letter-spacing: -.01em; }
+nav { position: sticky; top: 24px; align-self: start; font-size: 15px; }
+nav p { font-weight: 600; margin: 0 0 8px; color: var(--muted); font-size: 13px; text-transform: uppercase; letter-spacing: .05em; }
+nav ul { list-style: none; margin: 0; padding: 0; }
+nav li { margin: 0; }
+nav a { display: block; padding: 6px 10px; border-left: 2px solid var(--line); color: var(--muted); text-decoration: none; }
+nav a:hover, nav a.active { color: var(--accent); border-left-color: var(--accent); }
+main h2 { font-size: 26px; line-height: 1.25; margin: 56px 0 12px; padding-top: 8px; }
+main h3 { font-size: 19px; margin: 32px 0 8px; }
+main > p:first-child { margin-top: 0; }
+p, li { max-width: 68ch; }
+a { color: var(--accent); }
+strong { font-weight: 650; }
+ol, ul { padding-left: 1.3em; }
+li { margin: 6px 0; }
+blockquote { margin: 16px 0; padding: 12px 18px; border-left: 3px solid var(--accent);
+  background: var(--accent-soft); border-radius: 0 8px 8px 0; }
+blockquote p { margin: 0; }
+.table-wrap { overflow-x: auto; margin: 16px 0 20px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 15px; line-height: 1.5; }
+th, td { text-align: left; vertical-align: top; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+th { background: var(--accent-soft); font-weight: 600; }
+tr:last-child td { border-bottom: 0; }
+td:first-child { font-weight: 600; }
+.callout { background: var(--warn-soft); border: 1px solid var(--line); border-left: 4px solid var(--warn);
+  border-radius: 12px; padding: 4px 24px 12px; margin-top: 40px; }
+.callout h2 { margin-top: 20px; }
+li.task { list-style: none; margin-left: -1.3em; }
+li.task input { width: 18px; height: 18px; vertical-align: -3px; margin-right: 8px; accent-color: var(--accent); }
+li.task:has(input:checked) { color: var(--muted); text-decoration: line-through; }
+footer { grid-column: 2; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); padding-top: 16px; margin-top: 48px; }
+@media (max-width: 900px) {
+  .layout { grid-template-columns: minmax(0, 1fr); gap: 24px; padding: 32px 18px 72px; }
+  nav { position: static; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; background: var(--surface); }
+  footer { grid-column: 1; }
+}
+@media print {
+  nav, footer { display: none; }
+  .layout { display: block; padding: 0; }
+  body { background: #fff; color: #000; font-size: 12pt; }
+  h2, h3 { break-after: avoid; }
+  tr, .callout { break-inside: avoid; }
+  a { color: inherit; }
+}
+</style>
+</head>
+<body>
+<div class="layout">
+  <header>
+    <p class="eyebrow">Guia de estudo</p>
+    <h1>Guia de preparação: seleção docente de inglês no Senac</h1>
+  </header>
+  <nav aria-label="Sumário"><p>Nesta página</p><div class="toc"><ul>
+<li><a href="#o-que-a-banca-quer-ver">O que a banca quer ver</a></li>
+<li><a href="#se-faltar-tempo-o-essencial-em-30-minutos">Se faltar tempo: o essencial em 30 minutos</a></li>
+<li><a href="#modelo-pedagogico-senac-em-10-minutos">Modelo Pedagógico Senac em 10 minutos</a></li>
+<li><a href="#prova-1-aula-em-grupo">Prova 1: aula em grupo</a></li>
+<li><a href="#prova-2-analise-do-video-e-relato-escrito">Prova 2: análise do vídeo e relato escrito</a></li>
+<li><a href="#conselho-de-classe-simulado">Conselho de classe simulado</a></li>
+<li><a href="#banco-de-problemas-e-solucoes">Banco de problemas e soluções</a></li>
+<li><a href="#plano-de-estudo-e-checklist-final">Plano de estudo e checklist final</a></li>
+<li><a href="#fontes-para-estudar">Fontes para estudar</a></li>
+</ul></div></nav>
+  <main>
+
+<p><strong>Prova: 03/12/2026, quinta-feira, 9h30</strong>, no Senac Centro Politécnico (Riachuelo). Vaga: Professor do Ensino Técnico Integrado ao Médio, Inglês. A Atividade 1 parte de um PTD (Plano de Trabalho Docente) enviado pelo Senac no e-mail de convocação: ler esse PTD é a prioridade número um.</p>
+<h2 id="o-que-a-banca-quer-ver">O que a banca quer ver</h2>
+<p>A seleção testa três perguntas, e cada etapa cobre uma delas. Inglês fluente é pré-requisito, não diferencial: o que conta é mostrar raciocínio de professora.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Etapa</th>
+<th>Pergunta que a banca responde</th>
+<th>O que precisa aparecer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prova 1: aula em grupo</td>
+<td>Ela sabe ensinar?</td>
+<td>Aluno falando mais que a professora, objetivo claro, divisão justa do tempo com o grupo</td>
+</tr>
+<tr>
+<td>Prova 2: relato do vídeo</td>
+<td>Ela sabe identificar dificuldades?</td>
+<td>Descrição com evidência antes de opinião, um problema central bem nomeado</td>
+</tr>
+<tr>
+<td>Conselho de classe</td>
+<td>Ela sabe propor soluções?</td>
+<td>Proposta concreta, com prazo e forma de acompanhar, e escuta dos colegas</td>
+</tr>
+</tbody>
+</table></div>
+<p>Um detalhe pesa muito: o Senac tem um modelo pedagógico próprio, com vocabulário próprio. Usar esses termos com naturalidade nas três etapas mostra que ela estudou a instituição, e não só o conteúdo.</p>
+<section class="callout"><h2 id="se-faltar-tempo-o-essencial-em-30-minutos">Se faltar tempo: o essencial em 30 minutos</h2>
+<p>Se sobrar só meia hora, estude nesta ordem e ignore o resto do guia.</p>
+<ol>
+<li><strong>A aula do grupo (10 min).</strong> Decorar os quatro momentos do PTD e ensaiar em voz alta a tabela da "Proposta de aula para o grupo". É a parte com mais peso e a única que dá para preparar com antecedência.</li>
+<li><strong>Cinco palavras do Senac (5 min).</strong> Competência, situação de aprendizagem, ação-reflexão-ação, indicadores e recuperação contínua. Mais duas marcas formativas para citar: visão crítica e colaboração e comunicação.</li>
+<li><strong>O roteiro do relato (5 min).</strong> Descrever, interpretar, nomear um problema, propor a intervenção, dizer como acompanhar. Escrever essa sequência no rascunho assim que a prova começar.</li>
+<li><strong>A fórmula do conselho (2 min).</strong> Toda proposta tem três partes: o que fazer, quem faz e como acompanhar.</li>
+<li><strong>A frase coringa (3 min).</strong> Serve para quase qualquer pergunta sobre como resolver um problema: <em>"Eu partiria de uma situação real, deixaria os alunos tentarem primeiro, sistematizaria com a turma e acompanharia pelos indicadores, com feedback e recuperação contínua."</em></li>
+</ol>
+<p><strong>O que pode pular</strong>: as fontes acadêmicas, o "Plano B: adaptar a outro tema" e o detalhe do banco de problemas (leia só a coluna "Proposta concreta").</p>
+<p><strong>Na noite anterior</strong>: separar documento com foto, caneta e marcador, chegar 20 minutos antes e dormir. Um raciocínio claro rende mais na banca do que um termo decorado a mais.</p>
+</section><h2 id="modelo-pedagogico-senac-em-10-minutos">Modelo Pedagógico Senac em 10 minutos</h2>
+<p>O Senac ensina por <strong>competências</strong>: o aluno aprende fazendo algo real desde o início, e não ouvindo teoria primeiro para praticar depois. Quase tudo na banca vai girar em torno dessa ideia.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Termo</th>
+<th>O que significa</th>
+<th>Como usar na prova</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Competência</td>
+<td>Um fazer profissional observável, que combina conhecimentos, habilidades e atitudes/valores</td>
+<td>"O objetivo da aula é o aluno conseguir fazer X em inglês", e não "ensinar o tópico Y"</td>
+</tr>
+<tr>
+<td>Situação de aprendizagem</td>
+<td>Um desafio realista do mundo do trabalho, com um problema a resolver</td>
+<td>Montar a aula como uma situação real: atender um hóspede, fazer uma entrevista de emprego, responder um e-mail</td>
+</tr>
+<tr>
+<td>Ciclo ação-reflexão-ação</td>
+<td>O aluno tenta com o que já sabe, reflete com apoio do professor e refaz melhor</td>
+<td>É a espinha da aula da Prova 1 (ver próxima seção)</td>
+</tr>
+<tr>
+<td>Indicadores</td>
+<td>O que se observa para saber se a competência se desenvolveu</td>
+<td>Na avaliação, dizer o que vai observar, e não só "vou aplicar uma prova"</td>
+</tr>
+<tr>
+<td>Avaliação diagnóstica, formativa e somativa</td>
+<td>Antes, durante e no fim do processo</td>
+<td>A primeira tentativa do aluno já serve de diagnóstico</td>
+</tr>
+<tr>
+<td>Feedback</td>
+<td>Específico, descritivo, construtivo, no momento certo</td>
+<td>"Sua pronúncia está clara; agora vamos trabalhar o uso do passado"</td>
+</tr>
+<tr>
+<td>Recuperação contínua</td>
+<td>Retomar durante o processo, não só no fim</td>
+<td>Resposta padrão para aluno com baixo rendimento</td>
+</tr>
+<tr>
+<td>Professor mediador, aluno protagonista</td>
+<td>O aluno age; a professora organiza e orienta</td>
+<td>Falar menos, propor mais</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Marcas formativas</strong> (o perfil que todo egresso Senac deve ter). Citar uma ou duas no plano de aula e no relato conta pontos:</p>
+<ul>
+<li>Domínio técnico-científico</li>
+<li>Visão crítica</li>
+<li>Colaboração e comunicação</li>
+<li>Criatividade e atitude empreendedora</li>
+<li>Atitude sustentável e autonomia digital</li>
+</ul>
+<p><strong>Menções de avaliação</strong>: cada indicador é registrado como Atendido (A), Parcialmente atendido (PA) ou Não atendido (NA). A unidade curricular fecha como Desenvolvida (D) ou Não desenvolvida (ND). Não existe nota de 0 a 10. Isso costuma aparecer no conselho de classe.</p>
+<h2 id="prova-1-aula-em-grupo">Prova 1: aula em grupo</h2>
+<p>A aula ideal para o Senac é uma situação real resolvida em inglês, seguindo o ciclo ação-reflexão-ação. Na prática, isso é muito parecido com o <em>Task-Based Learning</em> do ensino de línguas, o que facilita a vida: ela pode citar os dois.</p>
+<p>O público é o <strong>Ensino Técnico Integrado ao Médio</strong>: adolescentes que fazem o ensino médio e um curso técnico ao mesmo tempo. A situação real da aula funciona melhor quando liga o inglês à área técnica deles (informática, administração, hospedagem etc.) e ao mundo de um jovem. O tema e a competência vêm do PTD do Senac.</p>
+<h3 id="o-ptd-da-prova-lingua-inglesa-1o-ano-mape-12-4o-bimestre">O PTD da prova: Língua Inglesa, 1º ano, MAPE 12 (4º bimestre)</h3>
+<p>O PDF enviado reúne PTDs de quatro componentes (Português, Inglês, Artes e Educação Física). O de inglês está nas páginas 19 a 31. O tema do bimestre é <strong>falar do futuro em inglês</strong> e perceber que cada forma comunica um grau diferente de certeza e compromisso. Os cursos técnicos citados para integração são Multimídia, Inteligência Artificial e Administração.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Semana</th>
+<th>Gramática</th>
+<th>Tema e produção</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Simple future (will)</td>
+<td>Previsões; vídeo de previsão do tempo</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Going to e present continuous com valor de futuro</td>
+<td>Projeto de vida; "feira de profissões" em duplas</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Zero e first conditional</td>
+<td>Consumo consciente; podcast argumentativo</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Imperativo</td>
+<td>Cidadania digital; campanha de conscientização</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>A aula precisa seguir os quatro momentos do PTD</strong>, com os nomes que a banca vai reconhecer:</p>
+<ol>
+<li><strong>Para despertar ideias | Mobilizar e envolver</strong>: um disparador curto (vídeo, imagem, pergunta), sem explicar a gramática.</li>
+<li><strong>Para desafiar o pensamento | Questionar e problematizar</strong>: a turma descobre a regra a partir de exemplos; a professora só sistematiza depois.</li>
+<li><strong>Para ler o mundo | Pesquisar e ampliar</strong>: ligar o tema à realidade com pesquisa, debate ou notícia.</li>
+<li><strong>Para colocar em prática | Produzir e praticar</strong>: produção autoral em inglês.</li>
+</ol>
+<p>O PTD termina com o <strong>Momento CIEP</strong> (a ligação com o material do estudante) e com <strong>O que é preciso observar e avaliar</strong>.</p>
+<p>Três marcas do PTD que valem ouro na aula: nunca apresentar a regra pronta, porque a turma constrói no quadro; fechar cada etapa com uma <strong>pergunta-ponte</strong> que leva à seguinte; e não reduzir will, going to e present continuous a "regra decorada", tratando a diferença como grau de certeza e compromisso.</p>
+<h3 id="proposta-de-aula-para-o-grupo-cerca-de-25-minutos">Proposta de aula para o grupo (cerca de 25 minutos)</h3>
+<p>Baseada na Semana 1, a mais fácil de executar numa turma simulada. Cada momento pode ficar com uma candidata, se o grupo tiver quatro pessoas.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Momento</th>
+<th>Tempo</th>
+<th>O que acontece</th>
+<th>Exemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mobilizar e envolver</td>
+<td>5 min</td>
+<td>Mostrar um trecho de previsão do tempo (ou ler em voz alta). Perguntar o que entenderam e que palavra indicou futuro. Escrever a frase no quadro, sem explicar</td>
+<td>"Temperatures will drop tonight."</td>
+</tr>
+<tr>
+<td>Questionar e problematizar</td>
+<td>7 min</td>
+<td>A turma monta no quadro a negativa e a pergunta. Depois: toda frase com <em>will</em> tem a mesma certeza? Comparar previsão com dado e chute</td>
+<td>"It will rain tomorrow" (app) vs. "Brazil will win the next World Cup"</td>
+</tr>
+<tr>
+<td>Pesquisar e ampliar</td>
+<td>6 min</td>
+<td>Em duplas, buscar no celular uma previsão real sobre IA, tecnologia ou mercado e classificar de "acho que vai" a "com certeza vai", dizendo qual é a evidência</td>
+<td>"AI will change many jobs by 2030"</td>
+</tr>
+<tr>
+<td>Produzir e praticar</td>
+<td>7 min</td>
+<td>Cada dupla apresenta uma previsão do tempo de 30 segundos, com três frases com <em>will</em></td>
+<td>"Tomorrow will be sunny in Rio..."</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Pergunta-ponte para fechar</strong>: "Quando falamos do futuro, estamos chutando ou prevendo com base em dados?"</p>
+<p><strong>Avaliação</strong>: observar se o aluno usa <em>will</em> na afirmativa, na negativa e na pergunta; se distingue previsão com evidência de opinião; e se participa e colabora. As primeiras respostas servem de diagnóstico, e o feedback vem na apresentação final. Marcas formativas: visão crítica, colaboração e comunicação.</p>
+<p><strong>Integração</strong>: citar IA (como sistemas projetam cenários a partir de dados) ou Multimídia (a produção do vídeo de previsão).</p>
+<p><strong>Plano B sem internet ou projetor</strong>: ler o boletim em voz alta e distribuir cartões impressos com previsões de um app, de um especialista e de um influenciador para a turma classificar.</p>
+<h3 id="se-o-grupo-ficar-com-outra-semana">Se o grupo ficar com outra semana</h3>
+<ul>
+<li><strong>Semana 2</strong>: disparador com a pergunta "vocês pensam mais em sonhos ou em planos?"; problematizar com "I think I'll be successful" vs. "I'm going to make this work"; produção de duas frases sobre os próprios planos, apresentadas em duplas.</li>
+<li><strong>Semana 3</strong>: disparador com imagem ou trecho sobre fast fashion; construir o zero conditional a partir de "If a brand cuts costs on labor, workers pay the price"; mini-debate (responsabilidade individual ou das marcas); produção de uma frase zero e uma first a partir de uma manchete.</li>
+<li><strong>Semana 4</strong>: disparador com slogans de campanhas ("Think before you post"); a turma descobre que estrutura se repete e constrói o imperativo; produção de um slogan e três frases de apoio para uma campanha de cidadania digital.</li>
+</ul>
+<h3 id="estrutura-generica-do-senac-acao-reflexao-acao">Estrutura genérica do Senac (ação-reflexão-ação)</h3>
+<ol>
+<li><strong>Contextualização</strong> (3 min). Uma imagem ou pergunta que apresenta a situação: "You work at a hotel reception. A guest arrives. What do you say?"</li>
+<li><strong>1ª ação</strong> (5 min). Em duplas, os alunos tentam com o inglês que já têm. A professora circula e anota erros e lacunas. Isso é a avaliação diagnóstica.</li>
+<li><strong>Reflexão</strong> (7 min). Foco na língua: as expressões que faltaram, um diálogo-modelo curto, pronúncia. Aqui entra a parte mais expositiva, mas dialogada.</li>
+<li><strong>2ª ação</strong> (7 min). As duplas refazem o diálogo, agora melhor, talvez com uma complicação nova ("the room isn't ready").</li>
+<li><strong>Feedback e síntese</strong> (3 min). O que melhorou entre a 1ª e a 2ª tentativa, e um comentário específico para a turma.</li>
+</ol>
+<h3 id="plano-b-adaptar-a-outro-tema">Plano B: adaptar a outro tema</h3>
+<p>Como o tema vem da banca, o que ela precisa levar pronto é a estrutura, e não a aula. Qualquer tema cabe nas cinco etapas acima. O trabalho no dia é transformar o tema em uma situação real em poucos minutos:</p>
+<ol>
+<li><strong>Perguntar</strong>: em que situação de trabalho alguém usa isso? O Senac forma para comércio e serviços, então hotel, loja, restaurante, escritório e turismo quase sempre servem.</li>
+<li><strong>Virar o tema em um fazer</strong>: "simple past" vira "contar uma experiência profissional numa entrevista de emprego".</li>
+<li><strong>Escolher a tarefa da dupla</strong>: um roleplay, um diálogo ou um texto curto que use o tema.</li>
+</ol>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Tema que a banca pode dar</th>
+<th>Situação real</th>
+<th>Tarefa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Simple past</td>
+<td>Entrevista de emprego</td>
+<td>Contar um emprego ou experiência anterior</td>
+</tr>
+<tr>
+<td>Greetings and introductions</td>
+<td>Primeiro dia num novo trabalho</td>
+<td>Apresentar-se à equipe</td>
+</tr>
+<tr>
+<td>There is / there are</td>
+<td>Recepção de hotel</td>
+<td>Descrever as instalações para um hóspede</td>
+</tr>
+<tr>
+<td>Numbers and prices</td>
+<td>Atendimento em loja</td>
+<td>Informar preços e fechar uma compra</td>
+</tr>
+<tr>
+<td>Comparatives</td>
+<td>Venda de produtos</td>
+<td>Ajudar um cliente a escolher entre dois produtos</td>
+</tr>
+<tr>
+<td>Can / could (requests)</td>
+<td>Restaurante</td>
+<td>Fazer e atender pedidos com cortesia</td>
+</tr>
+<tr>
+<td>Future (will / going to)</td>
+<td>Escritório</td>
+<td>Combinar a agenda de uma reunião</td>
+</tr>
+<tr>
+<td>Present continuous</td>
+<td>Telefone ou chamada de vídeo</td>
+<td>Explicar o que está acontecendo no momento</td>
+</tr>
+</tbody>
+</table></div>
+<p>Se o tema for bem escolar, como <em>verb to be</em>, a regra continua: contexto profissional e o aluno praticando antes da explicação. Mostrar essa conversão na hora, junto com o grupo, já é parte do que a banca avalia.</p>
+<h3 id="modelo-de-plano-de-aula">Modelo de plano de aula</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Exemplo preenchido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Competência / objetivo</td>
+<td>Recepcionar um hóspede em inglês, fazendo check-in</td>
+</tr>
+<tr>
+<td>Indicadores</td>
+<td>Cumprimenta e se apresenta; pede e confirma dados; resolve um imprevisto com cortesia</td>
+</tr>
+<tr>
+<td>Elementos</td>
+<td>Conhecimentos: vocabulário de hotelaria, perguntas com <em>could/would</em>. Habilidades: compreensão oral, fala. Atitudes: cordialidade, escuta</td>
+</tr>
+<tr>
+<td>Marca formativa</td>
+<td>Colaboração e comunicação</td>
+</tr>
+<tr>
+<td>Estratégias</td>
+<td>Roleplay em duplas, diálogo-modelo, correção em grupo</td>
+</tr>
+<tr>
+<td>Recursos</td>
+<td>Cartões com perfis de hóspedes, quadro, áudio curto (opcional)</td>
+</tr>
+<tr>
+<td>Avaliação</td>
+<td>Diagnóstica na 1ª ação; formativa na observação da 2ª ação com lista de verificação dos indicadores</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="trabalho-em-equipe-a-banca-observa-isso-tambem">Trabalho em equipe (a banca observa isso também)</h3>
+<ul>
+<li>Na hora de planejar, sugerir a estrutura acima, mas aceitar ideias. Quem centraliza perde ponto.</li>
+<li>Dividir as etapas entre as candidatas e combinar as transições ("agora a Ana vai mostrar o diálogo").</li>
+<li>Durante a aula dos colegas, ajudar sem roubar a cena: circular entre as duplas, entregar material.</li>
+<li>Respeitar o tempo combinado. Estourar o tempo prejudica a colega seguinte.</li>
+</ul>
+<h3 id="erros-comuns">Erros comuns</h3>
+<ul>
+<li>Aula expositiva longa sobre gramática antes de qualquer prática. Para o Senac, isso é o exemplo do que não fazer.</li>
+<li>Professora falando 80% do tempo.</li>
+<li>Objetivo vago ("ensinar o <em>simple past</em>") em vez de um fazer ("contar uma experiência profissional anterior numa entrevista").</li>
+</ul>
+<h2 id="prova-2-analise-do-video-e-relato-escrito">Prova 2: análise do vídeo e relato escrito</h2>
+<p>O segredo é separar o que <strong>viu</strong> do que <strong>acha</strong>, e só propor solução depois de nomear um problema com evidência. A pesquisa sobre formação de professores chama isso de "visão profissional" (<em>teacher noticing</em>): perceber, interpretar e só então decidir o que fazer.</p>
+<h3 id="durante-o-video-o-que-anotar">Durante o vídeo: o que anotar</h3>
+<p>Dividir a folha em duas colunas, <strong>O que aconteceu</strong> e <strong>O que isso pode significar</strong>. Prestar atenção em:</p>
+<ul>
+<li>Quem fala mais: a professora ou os alunos?</li>
+<li>Os alunos sabem o que precisam fazer? A instrução ficou clara?</li>
+<li>Há alunos de fora (calados, no celular, conversando)?</li>
+<li>Como a professora reage a erro, pergunta ou indisciplina?</li>
+<li>O conteúdo está ligado a alguma situação real ou é solto?</li>
+<li>Existe algum momento de avaliação ou feedback?</li>
+</ul>
+<h3 id="roteiro-do-relato-5-passos">Roteiro do relato (5 passos)</h3>
+<ol>
+<li><strong>Descrever</strong> a situação em 3 ou 4 frases, sem julgar. "A professora explica o conteúdo por cerca de 10 minutos; três alunos no fundo conversam entre si."</li>
+<li><strong>Interpretar</strong> com base no que foi visto. "A explicação longa e sem participação pode ter contribuído para a dispersão."</li>
+<li><strong>Nomear o problema pedagógico central</strong>. Um só, bem delimitado. Se houver outros, citar brevemente como secundários.</li>
+<li><strong>Propor a intervenção</strong>: o que mudar, com qual estratégia, e por quê. Amarrar no modelo Senac (situação de aprendizagem, ciclo ação-reflexão-ação, protagonismo do aluno).</li>
+<li><strong>Dizer como acompanhar</strong>: como saber se funcionou (indicadores, observação, feedback, recuperação contínua).</li>
+</ol>
+<h3 id="modelo-de-paragrafo-de-proposta">Modelo de parágrafo de proposta</h3>
+<blockquote>
+<p>Para envolver os alunos dispersos, eu reorganizaria a aula a partir de uma situação de aprendizagem: em vez de começar pela explicação, proporia que as duplas tentassem resolver uma tarefa real em inglês, como atender um cliente. A primeira tentativa serviria de diagnóstico; em seguida, eu trabalharia as expressões que faltaram e pediria que refizessem a tarefa. Acompanharia a evolução pelos indicadores da competência e daria feedback específico a cada dupla.</p>
+</blockquote>
+<h3 id="armadilhas">Armadilhas</h3>
+<ul>
+<li>Pular direto para a solução sem descrever nem interpretar.</li>
+<li>Soluções genéricas: "usar metodologias ativas", "tornar a aula dinâmica". Sempre dizer <strong>qual</strong> atividade e <strong>como</strong>.</li>
+<li>Culpar os alunos ou a professora do vídeo. O tom esperado é de colega que analisa, não de fiscal.</li>
+<li>Listar dez problemas rasos em vez de aprofundar um.</li>
+</ul>
+<h3 id="e-se-o-video-nao-for-de-uma-aula">E se o vídeo não for de uma aula?</h3>
+<p>O nome da atividade, "Relato de Observação e Intervenção Pedagógica", e o conselho de classe logo depois indicam que o mais provável é uma cena escolar: uma aula, um aluno com dificuldade, um conflito. Mas o vídeo pode ser sobre um tema (uma reportagem, um caso, uma situação social) para a professora transformar em ação. Nesse caso, o roteiro muda pouco:</p>
+<ol>
+<li><strong>Observar</strong>: qual é a questão central do vídeo e o que ela tem a ver com os alunos do técnico integrado.</li>
+<li><strong>Diagnosticar</strong>: que dificuldade, risco ou oportunidade de aprendizagem esse tema revela.</li>
+<li><strong>Intervir</strong>: transformar o tema em uma situação de aprendizagem, com o mesmo ciclo ação-reflexão-ação da Prova 1, e dizer onde entra o inglês.</li>
+<li><strong>Acompanhar</strong>: indicadores e feedback.</li>
+</ol>
+<p>A habilidade cobrada é a mesma nos dois casos: sair da observação para uma proposta concreta, com evidência e forma de acompanhar.</p>
+<h2 id="conselho-de-classe-simulado">Conselho de classe simulado</h2>
+<p>No conselho, a banca observa se ela fala com base em evidência, propõe algo concreto e constrói junto com os colegas. Quem só concorda perde tanto quanto quem domina a conversa.</p>
+<h3 id="como-participar">Como participar</h3>
+<ol>
+<li><strong>Ouvir primeiro.</strong> Deixar o caso ser apresentado e fazer uma pergunta que traga dado: "Em quais indicadores ele está como PA ou NA?" ou "Isso acontece em todas as disciplinas ou só em algumas?"</li>
+<li><strong>Falar do aluno pelo que ele faz, não pelo que ele é.</strong> "Ele não entregou as duas últimas atividades", e não "ele é preguiçoso".</li>
+<li><strong>Propor uma ação com três partes</strong>: o que fazer, quem faz, como acompanhar.</li>
+<li><strong>Construir sobre a fala dos colegas.</strong> "Concordo com a proposta da colega e acrescentaria..."</li>
+<li><strong>Fechar com encaminhamento.</strong> Retomar o que foi combinado e quando o grupo volta ao caso.</li>
+</ol>
+<h3 id="frases-prontas">Frases prontas</h3>
+<ul>
+<li>"Antes de decidir, seria bom entender a causa: é dificuldade de conteúdo, de frequência ou algo fora da escola?"</li>
+<li>"Proponho uma recuperação contínua focada nos indicadores não atendidos, com uma nova situação de aprendizagem e feedback individual."</li>
+<li>"Podemos envolver a coordenação pedagógica e a família ou responsável, se for menor de idade."</li>
+<li>"Sugiro registrarmos o combinado e reavaliarmos em duas semanas."</li>
+<li>"No meu componente, ele participa bem em atividades em dupla. Talvez valha usar isso a favor dele nas outras."</li>
+</ul>
+<h3 id="o-que-evitar">O que evitar</h3>
+<ul>
+<li>Rotular alunos ou turmas ("essa turma é fraca").</li>
+<li>Expor dados pessoais ou sensíveis de forma desnecessária.</li>
+<li>Propor só punição ou só "conversar com o aluno", sem plano pedagógico.</li>
+</ul>
+<h2 id="banco-de-problemas-e-solucoes">Banco de problemas e soluções</h2>
+<p>Os casos do vídeo e do conselho quase sempre caem em uma destas situações. Vale treinar uma resposta para cada uma em voz alta.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Situação</th>
+<th>Possíveis causas a investigar</th>
+<th>Proposta concreta</th>
+<th>Como acompanhar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Aluno que não aprende</td>
+<td>Lacuna de base, dificuldade de aprendizagem, faltas, problema fora da escola</td>
+<td>Diagnóstico do que ele já sabe; atividades em dupla com um colega mais avançado; recuperação contínua nos indicadores NA</td>
+<td>Rever os indicadores em 2 semanas; feedback individual</td>
+</tr>
+<tr>
+<td>Turma com baixo rendimento</td>
+<td>Aula centrada na exposição, instruções pouco claras, conteúdo sem relação com a prática</td>
+<td>Reorganizar em situações de aprendizagem com ciclo ação-reflexão-ação; tarefas curtas e reais</td>
+<td>Comparar a 1ª e a 2ª tentativa da mesma tarefa</td>
+</tr>
+<tr>
+<td>Indisciplina, conversa, celular</td>
+<td>Tarefa fácil ou difícil demais, tempo ocioso, falta de combinados</td>
+<td>Combinados construídos com a turma; papéis nos grupos; usar o celular a favor (dicionário, gravar o próprio diálogo)</td>
+<td>Observar se a dispersão cai nas aulas seguintes</td>
+</tr>
+<tr>
+<td>Aluno tímido que não fala em inglês</td>
+<td>Medo de errar, ansiedade, nível abaixo da turma</td>
+<td>Começar em dupla antes de falar para todos; erro tratado como parte da tarefa; elogio específico</td>
+<td>Registrar participação oral ao longo das aulas</td>
+</tr>
+<tr>
+<td>Turma heterogênea (níveis diferentes)</td>
+<td>Perfis de entrada muito distintos</td>
+<td>Mesma tarefa com níveis de apoio diferentes (banco de palavras, modelo pronto ou nenhum apoio); duplas mistas</td>
+<td>Indicadores iguais, caminhos diferentes</td>
+</tr>
+<tr>
+<td>Aluno com deficiência ou transtorno</td>
+<td>Barreiras de acesso, falta de adaptação</td>
+<td>Ouvir o aluno e a equipe pedagógica; adaptar recursos (legenda, fonte maior, tempo extra, apoio visual); manter a mesma competência como objetivo</td>
+<td>Acompanhamento junto à coordenação; respeito ao ritmo</td>
+</tr>
+<tr>
+<td>Faltas frequentes</td>
+<td>Trabalho, transporte, família, desmotivação</td>
+<td>Conversa individual para entender a causa; material para recuperar o conteúdo; envolver a coordenação</td>
+<td>Frequência e entrega nas semanas seguintes</td>
+</tr>
+</tbody>
+</table></div>
+<p>Uma ideia atravessa a tabela inteira: o Senac pede avaliação que respeite o ritmo de cada aluno e promova inclusão. Toda resposta fica mais forte se terminar com "e eu acompanharia por meio de...".</p>
+<h2 id="plano-de-estudo-e-checklist-final">Plano de estudo e checklist final</h2>
+<p>A prova é amanhã, então não dá tempo para as cinco sessões. Para hoje, nesta ordem: ler o PTD e esboçar a aula no modelo da Prova 1; fazer a sessão 1 (vocabulário do Senac); treinar uma vez o roteiro do relato da sessão 3. O resto é bônus.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Sessão</th>
+<th>Foco</th>
+<th>Tarefa prática</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Modelo Pedagógico Senac</td>
+<td>Ler as Diretrizes do MPS e o Guia de Prática Docente; explicar em voz alta, em 2 minutos, o que é competência e o ciclo ação-reflexão-ação</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Plano de aula</td>
+<td>Montar um plano completo no modelo da Prova 1 para um tema profissional</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Análise de vídeo</td>
+<td>Ver um vídeo de aula no YouTube e escrever um relato de 1 página com o roteiro de 5 passos</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Conselho de classe</td>
+<td>Simular com alguém dois casos do banco de problemas, usando as frases prontas</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Ensaio da aula</td>
+<td>Sortear um tema da tabela da Prova 1, planejar em 15 minutos e dar a aula de 20 minutos para alguém, cronometrando. Repetir com outro tema</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="checklist-para-o-dia">Checklist para o dia</h3>
+<ul>
+<li class="task"><input type="checkbox" id="c0"> Sei explicar competência, situação de aprendizagem e ciclo ação-reflexão-ação com minhas palavras</li>
+<li class="task"><input type="checkbox" id="c1"> Sei de cor as cinco marcas formativas</li>
+<li class="task"><input type="checkbox" id="c2"> Consigo transformar qualquer tema da banca em uma situação real em poucos minutos</li>
+<li class="task"><input type="checkbox" id="c3"> Sei as menções A, PA, NA e D, ND</li>
+<li class="task"><input type="checkbox" id="c4"> Treinei o relato com o roteiro de 5 passos pelo menos uma vez</li>
+<li class="task"><input type="checkbox" id="c5"> Tenho uma resposta para cada linha do banco de problemas</li>
+<li class="task"><input type="checkbox" id="c6"> Levo material simples para a aula (cartões, folhas, marcador)</li>
+</ul>
+<h2 id="fontes-para-estudar">Fontes para estudar</h2>
+<p>Os dois primeiros são leitura obrigatória; os demais servem para aprofundar.</p>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://espacodocente.senac.br/wp-content/uploads/2024/08/Diretrizes-MPS-2024.pdf">Diretrizes do Modelo Pedagógico Senac (2024)</a>: marcas formativas, princípios, conceito de competência e menções de avaliação.</li>
+<li><a target="_blank" rel="noopener" href="https://espacodocente.senac.br/wp-content/uploads/2024/06/guia_pratica_docente_MPS.pdf">Guia de Prática Docente no Modelo Pedagógico Senac (2023)</a>: como montar uma situação de aprendizagem, checklist de análise e exemplos de feedback.</li>
+<li><a target="_blank" rel="noopener" href="https://espacodocente.senac.br/wp-content/uploads/2024/04/DocTec3_Planejamento_2022.pdf">Documento Técnico 3: Planejamento Docente</a> e <a target="_blank" rel="noopener" href="https://espacodocente.senac.br/wp-content/uploads/2024/04/DocTec5_AvaliacaoApren_2022.pdf">Documento Técnico 5: Avaliação da Aprendizagem</a>.</li>
+<li><a target="_blank" rel="noopener" href="https://espacodocente.senac.br/wp-content/uploads/2024/04/Roteiro-Unificado-MPS-2023.pdf">Roteiro de Estudos da Coleção de Documentos Técnicos do MPS</a>: um mapa de tudo o que o Senac publica sobre o modelo.</li>
+<li><a target="_blank" rel="noopener" href="https://www.redalyc.org/pdf/684/68470109.pdf">Nono e Mizukami, Possibilidades formativas e investigativas de casos de ensino</a>: base teórica para analisar situações de sala de aula.</li>
+<li><a target="_blank" rel="noopener" href="https://www.scielo.br/j/ciedu/a/qKn5QRHsXPZrS7kqKrvnYNw/?format=pdf">Braga e Cyrino, Visão profissional na análise de episódios de aula (Ciência &amp; Educação, 2022)</a>: como analisar um episódio gravado de aula.</li>
+<li><a target="_blank" rel="noopener" href="https://sites.northwestern.edu/miriamsherin/files/2021/02/Sherin-van-Es-JTE.pdf">Sherin e van Es, Effects of Video Club Participation on Teachers' Professional Vision</a>: a origem do conceito de "visão profissional" com vídeo.</li>
+</ul>
+  </main>
+  <footer>Baseado nos documentos públicos do Modelo Pedagógico Senac e no PTD de Língua Inglesa (MAPE 12, 1º ano). A lista de checagem fica salva neste navegador.</footer>
+</div>
+<script>
+// Checklist lembra o que foi marcado (só neste navegador)
+document.querySelectorAll('li.task input').forEach(function (box) {
+  var key = 'guia-senac-' + box.id;
+  try { box.checked = localStorage.getItem(key) === '1'; } catch (e) {}
+  box.addEventListener('change', function () {
+    try { localStorage.setItem(key, box.checked ? '1' : '0'); } catch (e) {}
+  });
+});
+// Destaca no sumário a seção que está na tela
+var links = Array.from(document.querySelectorAll('nav a'));
+var obs = new IntersectionObserver(function (entries) {
+  entries.forEach(function (en) {
+    if (en.isIntersecting) {
+      links.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id); });
+    }
+  });
+}, { rootMargin: '0px 0px -70% 0px' });
+document.querySelectorAll('main h2[id]').forEach(function (h) { obs.observe(h); });
+</script>
+</body>
+</html>
